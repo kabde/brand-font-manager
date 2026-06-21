@@ -1,0 +1,147 @@
+/**
+ * Brand Font Manager — Admin CSS
+ */
+
+/* ── Preview ──────────────────────────────────────────────────────────────── */
+
+#bfm-preview {
+    background: #fff;
+    transition: all 200ms ease;
+}
+
+#bfm-preview-heading {
+    font-size: 1.6em;
+    color: #1d2327;
+    transition: font-family 200ms, font-weight 200ms;
+}
+
+#bfm-preview-body {
+    font-size: 14px;
+    line-height: 1.7;
+    transition: font-family 200ms, font-weight 200ms;
+}
+
+#bfm-preview-button {
+    transition: font-family 200ms, font-weight 200ms;
+    font-size: 14px;
+}
+
+#bfm-preview-button:hover {
+    background: #e5a840 !important;
+}
+
+/* ── Font Selects ─────────────────────────────────────────────────────────── */
+
+.bfm-font-select {
+    min-width: 220px;
+    margin-right: 8px;
+}
+
+.bfm-weight-select {
+    min-width: 80px;
+}
+
+/* ── Upload Area ──────────────────────────────────────────────────────────── */
+
+.bfm-upload-area {
+    background: #fff;
+    border: 2px dashed #e5e7eb;
+    border-radius: 8px;
+    padding: 20px 24px;
+    transition: border-color 200ms;
+}
+
+.bfm-upload-area:hover {
+    border-color: #ffc45e;
+}
+
+.bfm-upload-area .form-table th {
+    width: 160px;
+}
+
+/* ── Scanner Results ──────────────────────────────────────────────────────── */
+
+#bfm-scan-results h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1d2327;
+}
+
+#bfm-scan-results table {
+    margin-bottom: 16px;
+}
+
+#bfm-scan-results td,
+#bfm-scan-results th {
+    padding: 8px 12px;
+}
+
+/* ── Advanced Table ───────────────────────────────────────────────────────── */
+
+.bfm-advanced-table {
+    margin-bottom: 20px;
+}
+
+.bfm-advanced-table th {
+    font-weight: 600;
+    font-size: 13px;
+    color: #374151;
+    padding: 10px 12px;
+    background: #f9fafb;
+}
+
+.bfm-advanced-table td {
+    padding: 8px 12px;
+    vertical-align: middle;
+}
+
+.bfm-advanced-table select {
+    min-width: 160px;
+}
+
+.bfm-advanced-table .bfm-adv-weight {
+    min-width: 70px;
+}
+
+.bfm-advanced-table .bfm-adv-size {
+    width: 100px;
+}
+
+/* ── Font List ────────────────────────────────────────────────────────────── */
+
+#bfm-font-list table {
+    margin-top: 8px;
+}
+
+#bfm-font-list td,
+#bfm-font-list th {
+    padding: 10px 12px;
+}
+
+.bfm-delete-font {
+    transition: opacity 120ms;
+}
+
+.bfm-delete-font:hover {
+    opacity: 0.8;
+}
+
+/* ── Responsive ───────────────────────────────────────────────────────────── */
+
+@media (max-width: 782px) {
+    .bfm-font-select {
+        min-width: 100%;
+        margin-right: 0;
+        margin-bottom: 8px;
+    }
+
+    .bfm-advanced-table select,
+    .bfm-advanced-table .bfm-adv-size {
+        min-width: 100%;
+        width: 100%;
+    }
+
+    .bfm-upload-area .form-table th {
+        width: auto;
+    }
+}
