@@ -181,6 +181,16 @@ function bfm_check_plugin_update( $transient ) {
 }
 add_filter( 'pre_set_site_transient_update_plugins', 'bfm_check_plugin_update' );
 
+// Force update check on admin pages (max once per hour)
+function bfm_force_update_check() {
+    $last = get_option( 'bfm_last_update_check', 0 );
+    if ( time() - $last > 3600 ) {
+        delete_site_transient( 'update_plugins' );
+        update_option( 'bfm_last_update_check', time() );
+    }
+}
+add_action( 'admin_init', 'bfm_force_update_check' );
+
 /**
  * Admin notice when not licensed
  */
