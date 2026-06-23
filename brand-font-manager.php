@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Brand Font Manager
  * Description: Manage your site fonts with 3 modes: Simple, Advanced, and Strict. Includes font scanner and custom font upload.
- * Version:     2.0.0
+ * Version:     2.1.0
  * Author:      Abderrahim KHALID
  * Text Domain: brand-font-manager
  * Domain Path: /languages
@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'BFM_VERSION', '2.0.0' );
+define( 'BFM_VERSION', '2.1.0' );
 define( 'BFM_FILE', __FILE__ );
 define( 'BFM_BASENAME', plugin_basename( __FILE__ ) );
 define( 'BFM_PATH', plugin_dir_path( __FILE__ ) );
