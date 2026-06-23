@@ -1,0 +1,829 @@
+# French translation for Brand Font Manager
+# Copyright (C) 2025 Abderrahim KHALID
+# This file is distributed under the same license as the Brand Font Manager plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Brand Font Manager 2.0.0\n"
+"Report-Msgid-Bugs-To: contact@khalid.digital\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: Abderrahim KHALID <contact@khalid.digital>\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Claude Code\n"
+"X-Domain: brand-font-manager\n"
+
+#. Plugin Name of the plugin
+msgid "Brand Font Manager"
+msgstr "Brand Font Manager"
+
+#: admin/class-bfm-settings.php
+msgid "You do not have sufficient permissions."
+msgstr "Vous n'avez pas les permissions suffisantes."
+
+#: admin/class-bfm-settings.php
+msgid "License"
+msgstr "Licence"
+
+#: admin/class-bfm-settings.php
+msgid "Simple"
+msgstr "Simple"
+
+#: admin/class-bfm-settings.php
+msgid "Advanced"
+msgstr "Avancé"
+
+#: admin/class-bfm-settings.php
+msgid "Strict"
+msgstr "Strict"
+
+#: admin/class-bfm-settings.php
+msgid "Scanner"
+msgstr "Scanner"
+
+#: admin/class-bfm-settings.php
+msgid "Custom Fonts"
+msgstr "Polices personnalisées"
+
+#: admin/class-bfm-settings.php
+msgid "Documentation"
+msgstr "Documentation"
+
+#: admin/class-bfm-settings.php
+msgid "License Active"
+msgstr "Licence Active"
+
+#: admin/class-bfm-settings.php
+msgid "License key"
+msgstr "Clé de licence"
+
+#: admin/class-bfm-settings.php
+msgid "Domain"
+msgstr "Domaine"
+
+#: admin/class-bfm-settings.php
+msgid "Expiration"
+msgstr "Expiration"
+
+#: admin/class-bfm-settings.php
+#, php-format
+msgid "Expired on %s"
+msgstr "Expirée le %s"
+
+#: admin/class-bfm-settings.php
+#, php-format
+msgid "%1$s (%2$d day remaining)"
+msgid_plural "%1$s (%2$d days remaining)"
+msgstr[0] "%1$s (%2$d jour restant)"
+msgstr[1] "%1$s (%2$d jours restants)"
+
+#: admin/class-bfm-settings.php
+#, php-format
+msgid "%1$s (%2$d days remaining)"
+msgstr "%1$s (%2$d jours restants)"
+
+#: admin/class-bfm-settings.php
+msgid "Lifetime (no expiration)"
+msgstr "Lifetime (pas d'expiration)"
+
+#: admin/class-bfm-settings.php
+msgid "Deactivate license"
+msgstr "Désactiver la licence"
+
+#: admin/class-bfm-settings.php
+msgid "Activate your license"
+msgstr "Activez votre licence"
+
+#: admin/class-bfm-settings.php
+msgid "Enter your license key to activate Brand Font Manager."
+msgstr "Entrez votre clé de licence pour activer Brand Font Manager."
+
+#: admin/class-bfm-settings.php
+msgid "Activate license"
+msgstr "Activer la licence"
+
+#: admin/class-bfm-settings.php
+msgid "Simple Mode"
+msgstr "Mode Simple"
+
+#: admin/class-bfm-settings.php
+msgid "Choose your main fonts. They will be applied automatically across the entire site."
+msgstr "Choisissez vos polices principales. Elles seront appliquées automatiquement sur tout le site."
+
+#: admin/class-bfm-settings.php
+msgid "Heading font"
+msgstr "Police des titres"
+
+#: admin/class-bfm-settings.php
+msgid "System"
+msgstr "Système"
+
+#: admin/class-bfm-settings.php
+msgid "Custom"
+msgstr "Personnalisée"
+
+#: admin/class-bfm-settings.php
+msgid "Body font"
+msgstr "Police du corps"
+
+#: admin/class-bfm-settings.php
+msgid "Button font"
+msgstr "Police des boutons"
+
+#: admin/class-bfm-settings.php
+msgid "Recommended pairings"
+msgstr "Combinaisons recommandées"
+
+#: admin/class-bfm-settings.php
+msgid "Click a pairing to apply it instantly."
+msgstr "Cliquez sur une combinaison pour l'appliquer instantanément."
+
+#: admin/class-bfm-settings.php
+msgid "Sample heading"
+msgstr "Titre d'exemple"
+
+#: admin/class-bfm-settings.php
+msgid "Sample button"
+msgstr "Bouton d'exemple"
+
+#: admin/class-bfm-settings.php
+msgid "Typography performance score"
+msgstr "Score de performance typographique"
+
+#: admin/class-bfm-settings.php
+msgid "Custom CSS"
+msgstr "CSS personnalisé"
+
+#: admin/class-bfm-settings.php
+msgid "Custom CSS added after font rules."
+msgstr "CSS personnalisé ajouté après les règles de police."
+
+#: admin/class-bfm-settings.php
+msgid "Save"
+msgstr "Enregistrer"
+
+#: admin/class-bfm-settings.php
+msgid "Advanced Mode"
+msgstr "Mode Avancé"
+
+#: admin/class-bfm-settings.php
+msgid "Configure the font, weight, and size for each element individually."
+msgstr "Configurez la police, le poids et la taille pour chaque élément individuellement."
+
+#: admin/class-bfm-settings.php
+msgid "Element"
+msgstr "Élément"
+
+#: admin/class-bfm-settings.php
+msgid "Font"
+msgstr "Police"
+
+#: admin/class-bfm-settings.php
+msgid "Weight"
+msgstr "Poids"
+
+#: admin/class-bfm-settings.php
+msgid "Size"
+msgstr "Taille"
+
+#: admin/class-bfm-settings.php
+msgid "Body"
+msgstr "Corps"
+
+#: admin/class-bfm-settings.php
+msgid "Menu"
+msgstr "Menu"
+
+#: admin/class-bfm-settings.php
+msgid "Buttons"
+msgstr "Boutons"
+
+#: admin/class-bfm-settings.php
+msgid "Forms"
+msgstr "Formulaires"
+
+#: admin/class-bfm-settings.php
+msgid "Quotes"
+msgstr "Citations"
+
+#: admin/class-bfm-settings.php
+msgid "Code"
+msgstr "Code"
+
+#: admin/class-bfm-settings.php
+msgid "e.g. 16px, 1rem"
+msgstr "ex : 16px, 1rem"
+
+#: admin/class-bfm-settings.php
+msgid "Strict Mode"
+msgstr "Mode Strict"
+
+#: admin/class-bfm-settings.php
+msgid "Strict mode forces your fonts by overriding those loaded by the theme and plugins."
+msgstr "Le mode strict force vos polices en écrasant celles chargées par le thème et les plugins."
+
+#: admin/class-bfm-settings.php
+msgid "Enable strict mode"
+msgstr "Activer le mode strict"
+
+#: admin/class-bfm-settings.php
+msgid "Enable"
+msgstr "Activer"
+
+#: admin/class-bfm-settings.php
+msgid "Level"
+msgstr "Niveau"
+
+#: admin/class-bfm-settings.php
+msgid "Normal"
+msgstr "Normal"
+
+#: admin/class-bfm-settings.php
+msgid "Applies your fonts with high CSS specificity. Themes using !important may still override."
+msgstr "Applique vos polices avec une spécificité CSS élevée. Les thèmes avec !important peuvent encore passer."
+
+#: admin/class-bfm-settings.php
+msgid "Aggressive"
+msgstr "Agressif"
+
+#: admin/class-bfm-settings.php
+msgid "Uses !important on all font rules. Overrides everything except inline styles."
+msgstr "Utilise !important sur toutes les règles de police. Écrase tout sauf les styles inline."
+
+#: admin/class-bfm-settings.php
+msgid "Total"
+msgstr "Total"
+
+#: admin/class-bfm-settings.php
+msgid "Like Aggressive + disables Google Fonts loaded by other themes/plugins. <span style=\"color:#dc2626;font-weight:600;\">May break some icons.</span>"
+msgstr "Comme agressif + désactive les Google Fonts chargées par d'autres thèmes/plugins. <span style=\"color:#dc2626;font-weight:600;\">Peut casser certaines icônes.</span>"
+
+#: admin/class-bfm-settings.php
+msgid "Font Scanner"
+msgstr "Scanner de polices"
+
+#: admin/class-bfm-settings.php
+msgid "Analyze the fonts used by your theme and plugins."
+msgstr "Analysez les polices utilisées par votre thème et vos plugins."
+
+#: admin/class-bfm-settings.php
+msgid "Scan site"
+msgstr "Scanner le site"
+
+#: admin/class-bfm-settings.php
+msgid "Upload your own font files (woff2, woff, ttf, otf). Max 25 MB per file."
+msgstr "Uploadez vos propres fichiers de police (woff2, woff, ttf, otf). Max 25 Mo par fichier."
+
+#: admin/class-bfm-settings.php
+msgid "Font name"
+msgstr "Nom de la police"
+
+#: admin/class-bfm-settings.php
+msgid "e.g. My Font"
+msgstr "ex : Ma Police"
+
+#: admin/class-bfm-settings.php
+msgid "File"
+msgstr "Fichier"
+
+#: admin/class-bfm-settings.php
+msgid "Upload font"
+msgstr "Uploader la police"
+
+#: admin/class-bfm-settings.php
+msgid "Installed fonts"
+msgstr "Polices installées"
+
+#: admin/class-bfm-settings.php
+msgid "No custom fonts installed."
+msgstr "Aucune police personnalisée installée."
+
+#: admin/class-bfm-settings.php
+msgid "Name"
+msgstr "Nom"
+
+#: admin/class-bfm-settings.php
+msgid "Actions"
+msgstr "Actions"
+
+#: admin/class-bfm-settings.php
+msgid "Delete"
+msgstr "Supprimer"
+
+#: admin/class-bfm-settings.php
+msgid "User Guide"
+msgstr "Guide d'utilisation"
+
+#: admin/class-bfm-settings.php
+msgid "Go to the <strong>Simple</strong> tab to quickly set up your 3 main fonts (headings, body, buttons)."
+msgstr "Allez dans l'onglet <strong>Simple</strong> pour configurer rapidement vos 3 polices principales (titres, corps, boutons)."
+
+#: admin/class-bfm-settings.php
+msgid "Use the <strong>Advanced</strong> tab to configure each element individually (H1, H2, menu, footer, etc.)."
+msgstr "Utilisez l'onglet <strong>Avancé</strong> pour configurer individuellement chaque élément (H1, H2, menu, footer, etc.)."
+
+#: admin/class-bfm-settings.php
+msgid "Enable <strong>Strict mode</strong> if your theme or plugins override your font choices."
+msgstr "Activez le <strong>mode Strict</strong> si votre thème ou vos plugins écrasent vos choix de polices."
+
+#: admin/class-bfm-settings.php
+msgid "Use the <strong>Scanner</strong> to detect which fonts are loaded on your site."
+msgstr "Utilisez le <strong>Scanner</strong> pour détecter quelles polices sont chargées sur votre site."
+
+#: admin/class-bfm-settings.php
+msgid "Upload your own fonts in the <strong>Custom Fonts</strong> tab."
+msgstr "Uploadez vos propres polices dans l'onglet <strong>Polices personnalisées</strong>."
+
+#: admin/class-bfm-settings.php
+msgid "The 3 modes"
+msgstr "Les 3 modes"
+
+#: admin/class-bfm-settings.php
+msgid "Mode"
+msgstr "Mode"
+
+#: admin/class-bfm-settings.php
+msgid "Description"
+msgstr "Description"
+
+#: admin/class-bfm-settings.php
+msgid "Ideal for"
+msgstr "Idéal pour"
+
+#: admin/class-bfm-settings.php
+msgid "3 fonts: headings, body, buttons. Automatic application."
+msgstr "3 polices : titres, corps, boutons. Application automatique."
+
+#: admin/class-bfm-settings.php
+msgid "Most websites"
+msgstr "La plupart des sites"
+
+#: admin/class-bfm-settings.php
+msgid "Per-element configuration (H1, H2, menu, etc.) with custom sizes."
+msgstr "Configuration par élément (H1, H2, menu, etc.) avec taille personnalisée."
+
+#: admin/class-bfm-settings.php
+msgid "Sites with precise design"
+msgstr "Sites avec design précis"
+
+#: admin/class-bfm-settings.php
+msgid "Forces your fonts by overriding those from themes/plugins."
+msgstr "Force vos polices en écrasant celles des thèmes/plugins."
+
+#: admin/class-bfm-settings.php
+msgid "Themes that load their own fonts"
+msgstr "Thèmes qui chargent leurs propres polices"
+
+#: admin/class-bfm-settings.php
+msgid "The scanner analyzes CSS files registered in WordPress (<code>wp_styles</code>) and detects:"
+msgstr "Le scanner analyse les fichiers CSS enregistrés dans WordPress (<code>wp_styles</code>) et détecte :"
+
+#: admin/class-bfm-settings.php
+msgid "Google Fonts loaded via <code>fonts.googleapis.com</code>"
+msgstr "Les Google Fonts chargées via <code>fonts.googleapis.com</code>"
+
+#: admin/class-bfm-settings.php
+msgid "Custom fonts loaded via <code>@font-face</code>"
+msgstr "Les polices personnalisées chargées via <code>@font-face</code>"
+
+#: admin/class-bfm-settings.php
+msgid "The source of each font (theme, plugin, core)"
+msgstr "La source de chaque police (thème, plugin, core)"
+
+#: admin/class-bfm-settings.php
+msgid "Premium feature."
+msgstr "Fonctionnalité premium."
+
+#: admin/class-bfm-settings.php
+msgid "Upload your own font files to use them in the Simple and Advanced selectors."
+msgstr "Uploadez vos propres fichiers de police pour les utiliser dans les sélecteurs Simple et Avancé."
+
+#: admin/class-bfm-settings.php
+msgid "Format"
+msgstr "Format"
+
+#: admin/class-bfm-settings.php
+msgid "Recommendation"
+msgstr "Recommandation"
+
+#: admin/class-bfm-settings.php
+msgid "Recommended — best compression, universal support"
+msgstr "Recommandé — meilleure compression, support universel"
+
+#: admin/class-bfm-settings.php
+msgid "Good compatibility, slightly heavier"
+msgstr "Bonne compatibilité, légèrement plus lourd"
+
+#: admin/class-bfm-settings.php
+msgid "Compatible everywhere, heavier than woff2"
+msgstr "Compatible partout, plus lourd que woff2"
+
+#: admin/class-bfm-settings.php
+msgid "OpenType, broad support"
+msgstr "OpenType, support large"
+
+#: admin/class-bfm-settings.php
+msgid "CSS Variables"
+msgstr "Variables CSS"
+
+#: admin/class-bfm-settings.php
+msgid "Brand Font Manager generates CSS variables in <code>:root</code>:"
+msgstr "Brand Font Manager génère des variables CSS dans <code>:root</code> :"
+
+#: admin/class-bfm-settings.php
+msgid "Variable"
+msgstr "Variable"
+
+#: admin/class-bfm-settings.php
+msgid "Usage"
+msgstr "Usage"
+
+#: admin/class-bfm-settings.php
+msgid "Body text font"
+msgstr "Police du corps de texte"
+
+#: admin/class-bfm-settings.php
+msgid "Heading font (H1-H6)"
+msgstr "Police des titres (H1-H6)"
+
+#: admin/class-bfm-settings.php
+msgid "Button and CTA font"
+msgstr "Police des boutons et CTA"
+
+#: admin/class-bfm-settings.php
+msgid "You can use these variables in your custom CSS: <code>font-family: var(--bfm-font-heading);</code>"
+msgstr "Vous pouvez utiliser ces variables dans votre CSS personnalisé : <code>font-family: var(--bfm-font-heading);</code>"
+
+#: admin/class-bfm-settings.php
+msgid "Strict Mode — Levels"
+msgstr "Mode Strict — Niveaux"
+
+#: admin/class-bfm-settings.php
+msgid "Behavior"
+msgstr "Comportement"
+
+#: admin/class-bfm-settings.php
+msgid "Risk"
+msgstr "Risque"
+
+#: admin/class-bfm-settings.php
+msgid "High CSS specificity"
+msgstr "Spécificité CSS élevée"
+
+#: admin/class-bfm-settings.php
+msgid "None"
+msgstr "Aucun"
+
+#: admin/class-bfm-settings.php
+msgid "<code>!important</code> on all rules"
+msgstr "<code>!important</code> sur toutes les règles"
+
+#: admin/class-bfm-settings.php
+msgid "Low"
+msgstr "Faible"
+
+#: admin/class-bfm-settings.php
+msgid "<code>!important</code> + disables third-party Google Fonts"
+msgstr "<code>!important</code> + désactive les Google Fonts tierces"
+
+#: admin/class-bfm-settings.php
+msgid "May break icons (FontAwesome, etc.)"
+msgstr "Peut casser des icônes (FontAwesome, etc.)"
+
+#: admin/class-bfm-settings.php
+msgid "The plugin requires a license key in the format <code>BFM-XXXX-XXXX-XXXX</code>"
+msgstr "Le plugin nécessite une clé de licence au format <code>BFM-XXXX-XXXX-XXXX</code>"
+
+#: admin/class-bfm-settings.php
+msgid "The license is validated automatically every 72 hours"
+msgstr "La licence est validée toutes les 72 heures automatiquement"
+
+#: admin/class-bfm-settings.php
+msgid "Plugin updates are automatic via the WordPress admin"
+msgstr "Les mises à jour du plugin sont automatiques via l'admin WordPress"
+
+#: admin/class-bfm-settings.php
+msgid "Support"
+msgstr "Support"
+
+#: admin/class-bfm-settings.php
+msgid "For any question or issue:"
+msgstr "Pour toute question ou problème :"
+
+#: admin/class-bfm-settings.php
+#, php-format
+msgid "Email: %s"
+msgstr "Email : %s"
+
+#: admin/class-bfm-ajax.php inc/license.php
+msgid "Permission denied."
+msgstr "Permission refusée."
+
+#: admin/class-bfm-ajax.php
+msgid "No file uploaded."
+msgstr "Aucun fichier envoyé."
+
+#: admin/class-bfm-ajax.php
+msgid "Font name is required."
+msgstr "Le nom de la police est requis."
+
+#: admin/class-bfm-ajax.php
+msgid "Unsupported format. Use woff2, woff, ttf, or otf."
+msgstr "Format non supporté. Utilisez woff2, woff, ttf ou otf."
+
+#: admin/class-bfm-ajax.php
+msgid "Invalid file type."
+msgstr "Type de fichier invalide."
+
+#: admin/class-bfm-ajax.php
+msgid "File exceeds the maximum size of 25 MB."
+msgstr "Le fichier dépasse la taille maximum de 25 Mo."
+
+#: admin/class-bfm-ajax.php
+msgid "Error during file upload."
+msgstr "Erreur lors de l'upload du fichier."
+
+#: admin/class-bfm-ajax.php
+msgid "Unable to create the fonts directory. Check permissions."
+msgstr "Impossible de créer le dossier de polices. Vérifiez les permissions."
+
+#: admin/class-bfm-ajax.php
+msgid "Unable to save the file."
+msgstr "Impossible de sauvegarder le fichier."
+
+#: admin/class-bfm-ajax.php
+#, php-format
+msgid "Font \"%s\" uploaded successfully."
+msgstr "Police « %s » uploadée avec succès."
+
+#: admin/class-bfm-ajax.php
+msgid "Font not found."
+msgstr "Police introuvable."
+
+#: admin/class-bfm-ajax.php
+msgid "Font deleted."
+msgstr "Police supprimée."
+
+#: admin/class-bfm-ajax.php
+msgid "Premium feature required. Please activate your license."
+msgstr "Fonctionnalité premium requise. Veuillez activer votre licence."
+
+#: inc/license.php
+msgid "Too many attempts. Please try again in one minute."
+msgstr "Trop de tentatives. Réessayez dans une minute."
+
+#: inc/license.php
+msgid "Invalid license format."
+msgstr "Format de licence invalide."
+
+#: inc/license.php
+#, php-format
+msgid "Connection error: %s"
+msgstr "Erreur de connexion : %s"
+
+#: inc/license.php
+msgid "License activated."
+msgstr "Licence activée."
+
+#: inc/license.php
+msgid "Activation failed."
+msgstr "Activation échouée."
+
+#: inc/license.php
+msgid "License deactivated."
+msgstr "Licence désactivée."
+
+#: inc/license.php
+#, php-format
+msgid "Please <a href=\"%s\">activate your license</a> to use the plugin."
+msgstr "Veuillez <a href=\"%s\">activer votre licence</a> pour utiliser le plugin."
+
+#: inc/license.php
+#, php-format
+msgid "Your license has expired. <a href=\"%s\">Renew</a>"
+msgstr "Votre licence a expiré. <a href=\"%s\">Renouveler</a>"
+
+#: inc/license.php
+#, php-format
+msgid "Your license expires in %1$d day. <a href=\"%2$s\">View</a>"
+msgid_plural "Your license expires in %1$d days. <a href=\"%2$s\">View</a>"
+msgstr[0] "Votre licence expire dans %1$d jour. <a href=\"%2$s\">Voir</a>"
+msgstr[1] "Votre licence expire dans %1$d jours. <a href=\"%2$s\">Voir</a>"
+
+#. JS strings — admin/js/bfm-admin.js
+
+#: admin/js/bfm-admin.js
+msgid "Activating..."
+msgstr "Activation..."
+
+#: admin/js/bfm-admin.js
+msgid "Connection error."
+msgstr "Erreur de connexion."
+
+#: admin/js/bfm-admin.js
+msgid "Deactivate the license on this domain?"
+msgstr "Désactiver la licence sur ce domaine ?"
+
+#: admin/js/bfm-admin.js
+msgid "Deactivating..."
+msgstr "Désactivation..."
+
+#: admin/js/bfm-admin.js
+msgid "Modern & Clean"
+msgstr "Moderne & Clean"
+
+#: admin/js/bfm-admin.js
+msgid "The most popular duo for modern websites."
+msgstr "Le duo le plus populaire pour les sites modernes."
+
+#: admin/js/bfm-admin.js
+msgid "Elegant & Readable"
+msgstr "Élégant & Lisible"
+
+#: admin/js/bfm-admin.js
+msgid "Perfect for lifestyle and luxury blogs."
+msgstr "Parfait pour les blogs lifestyle et luxe."
+
+#: admin/js/bfm-admin.js
+msgid "Classic & Universal"
+msgstr "Classique & Universel"
+
+#: admin/js/bfm-admin.js
+msgid "Safe combination for any type of site."
+msgstr "Combinaison safe pour tout type de site."
+
+#: admin/js/bfm-admin.js
+msgid "Bold & Technical"
+msgstr "Bold & Technique"
+
+#: admin/js/bfm-admin.js
+msgid "Ideal for tech sites and startups."
+msgstr "Idéal pour les sites tech et startups."
+
+#: admin/js/bfm-admin.js
+msgid "Soft & Rounded"
+msgstr "Doux & Arrondi"
+
+#: admin/js/bfm-admin.js
+msgid "Friendly and accessible vibe."
+msgstr "Ambiance friendly et accessible."
+
+#: admin/js/bfm-admin.js
+msgid "Futuristic & Minimal"
+msgstr "Futuriste & Minimal"
+
+#: admin/js/bfm-admin.js
+msgid "Modern and clean design system."
+msgstr "Design system moderne et épuré."
+
+#: admin/js/bfm-admin.js
+msgid "Geometric & Pro"
+msgstr "Géométrique & Pro"
+
+#: admin/js/bfm-admin.js
+msgid "For agencies and SaaS."
+msgstr "Pour les agences et les SaaS."
+
+#: admin/js/bfm-admin.js
+msgid "Creative & Original"
+msgstr "Créatif & Original"
+
+#: admin/js/bfm-admin.js
+msgid "Stand out with character."
+msgstr "Se démarquer avec caractère."
+
+#: admin/js/bfm-admin.js
+msgid "Serif & Sans"
+msgstr "Serif & Sans"
+
+#: admin/js/bfm-admin.js
+msgid "Contrast for long reads + navigation."
+msgstr "Contraste lecture longue + navigation."
+
+#: admin/js/bfm-admin.js
+msgid "Startup & Product"
+msgstr "Startup & Product"
+
+#: admin/js/bfm-admin.js
+msgid "The choice for apps and dashboards."
+msgstr "Le choix des apps et dashboards."
+
+#: admin/js/bfm-admin.js
+msgid "1 family — excellent"
+msgstr "1 famille — excellent"
+
+#: admin/js/bfm-admin.js
+msgid "2 families — optimal"
+msgstr "2 familles — optimal"
+
+#: admin/js/bfm-admin.js
+msgid "3 families — acceptable"
+msgstr "3 familles — acceptable"
+
+#: admin/js/bfm-admin.js
+msgid "families — too many"
+msgstr "familles — trop"
+
+#: admin/js/bfm-admin.js
+msgid "System fonts only — ultra fast"
+msgstr "Polices système uniquement — ultra rapide"
+
+#: admin/js/bfm-admin.js
+msgid "Google Font(s) — good"
+msgstr "Google Font(s) — bien"
+
+#: admin/js/bfm-admin.js
+msgid "Google Fonts — reduce if possible"
+msgstr "Google Fonts — réduire si possible"
+
+#: admin/js/bfm-admin.js
+msgid "weights — light"
+msgstr "weights — léger"
+
+#: admin/js/bfm-admin.js
+msgid "weights — moderate"
+msgstr "weights — modéré"
+
+#: admin/js/bfm-admin.js
+msgid "weights — heavy"
+msgstr "weights — lourd"
+
+#: admin/js/bfm-admin.js
+msgid "fast"
+msgstr "rapide"
+
+#: admin/js/bfm-admin.js
+msgid "acceptable"
+msgstr "acceptable"
+
+#: admin/js/bfm-admin.js
+msgid "slow"
+msgstr "lent"
+
+#: admin/js/bfm-admin.js
+msgid "Body = Buttons — saves requests"
+msgstr "Body = Boutons — économie de requêtes"
+
+#: admin/js/bfm-admin.js
+msgid "Please enter a font name."
+msgstr "Veuillez entrer un nom de police."
+
+#: admin/js/bfm-admin.js
+msgid "Please select a file."
+msgstr "Veuillez sélectionner un fichier."
+
+#: admin/js/bfm-admin.js
+msgid "Uploading..."
+msgstr "Upload en cours..."
+
+#: admin/js/bfm-admin.js
+msgid "Upload..."
+msgstr "Upload..."
+
+#: admin/js/bfm-admin.js
+msgid "Delete this font?"
+msgstr "Supprimer cette police ?"
+
+#: admin/js/bfm-admin.js
+msgid "Deleting..."
+msgstr "Suppression..."
+
+#: admin/js/bfm-admin.js
+msgid "Scanning..."
+msgstr "Scan en cours..."
+
+#: admin/js/bfm-admin.js
+msgid "Analyzing fonts..."
+msgstr "Analyse des polices..."
+
+#: admin/js/bfm-admin.js
+msgid "Error"
+msgstr "Erreur"
+
+#: admin/js/bfm-admin.js
+msgid "Google Fonts detected"
+msgstr "Google Fonts détectées"
+
+#: admin/js/bfm-admin.js
+msgid "Source"
+msgstr "Source"
+
+#: admin/js/bfm-admin.js
+msgid "Custom fonts detected"
+msgstr "Polices personnalisées détectées"
+
+#: admin/js/bfm-admin.js
+msgid "No external fonts detected."
+msgstr "Aucune police externe détectée."
+
+#: admin/js/bfm-admin.js
+msgid "font(s)"
+msgstr "police(s)"
+
+#: admin/js/bfm-admin.js
+msgid "detected on your site."
+msgstr "détectée(s) sur votre site."

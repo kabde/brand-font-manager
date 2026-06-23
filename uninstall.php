@@ -26,10 +26,12 @@ delete_transient( 'bfm_premium_fresh' );
 // Clear cron
 wp_clear_scheduled_hook( 'bfm_validate_license_cron' );
 
-// Remove capability
-$role = get_role( 'administrator' );
-if ( $role ) {
-    $role->remove_cap( 'manage_bfm' );
+// Remove capability from all roles
+foreach ( [ 'administrator', 'editor', 'author' ] as $role_name ) {
+    $role = get_role( $role_name );
+    if ( $role && $role->has_cap( 'manage_bfm' ) ) {
+        $role->remove_cap( 'manage_bfm' );
+    }
 }
 
 // Delete uploads/brand-fonts/ folder

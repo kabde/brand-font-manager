@@ -5,6 +5,7 @@
  * Version:     2.0.0
  * Author:      Abderrahim KHALID
  * Text Domain: brand-font-manager
+ * Domain Path: /languages
  * Network:     true
  * Requires at least: 5.0
  * Tested up to: 7.0
@@ -22,6 +23,12 @@ define( 'BFM_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BFM_URL',  plugin_dir_url( __FILE__ ) );
 define( 'BFM_CAPABILITY', 'manage_bfm' );
 define( 'BFM_API_URL', 'https://dp-starter.khalid.digital' );
+
+// Load translations
+function bfm_load_textdomain() {
+    load_plugin_textdomain( 'brand-font-manager', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+}
+add_action( 'init', 'bfm_load_textdomain' );
 
 // License system FIRST
 require_once BFM_PATH . 'inc/license.php';

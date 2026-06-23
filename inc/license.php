@@ -31,13 +31,13 @@ function bfm_is_licensed() {
 function bfm_activate_license( $key ) {
     $attempts = (int) get_transient( 'bfm_license_attempts' );
     if ( $attempts >= 5 ) {
-        return [ 'success' => false, 'message' => 'Trop de tentatives. Réessayez dans une minute.' ];
+        return [ 'success' => false, 'message' => __( 'Too many attempts. Please try again in one minute.', 'brand-font-manager' ) ];
     }
     set_transient( 'bfm_license_attempts', $attempts + 1, MINUTE_IN_SECONDS );
 
     $key = strtoupper( sanitize_text_field( trim( $key ) ) );
     if ( ! preg_match( '/^BFM-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/', $key ) ) {
-        return [ 'success' => false, 'message' => 'Format de licence invalide.' ];
+        return [ 'success' => false, 'message' => __( 'Invalid license format.', 'brand-font-manager' ) ];
     }
 
     $response = wp_remote_post( BFM_API_URL . '/activate', [
@@ -52,7 +52,8 @@ function bfm_activate_license( $key ) {
 
     if ( is_wp_error( $response ) ) {
         error_log( '[BFM] License activation error: ' . $response->get_error_message() );
-        return [ 'success' => false, 'message' => 'Erreur de connexion: ' . $response->get_error_message() ];
+        /* translators: %s: error message */
+        return [ 'success' => false, 'message' => sprintf( __( 'Connection error: %s', 'brand-font-manager' ), $response->get_error_message() ) ];
     }
 
     $body = json_decode( wp_remote_retrieve_body( $response ), true );
@@ -65,10 +66,10 @@ function bfm_activate_license( $key ) {
             update_option( 'bfm_license_expires_at', sanitize_text_field( $body['expires_at'] ) );
         }
         set_transient( 'bfm_license_valid', 1, 72 * HOUR_IN_SECONDS );
-        return [ 'success' => true, 'message' => $body['message'] ?? 'Licence activée.' ];
+        return [ 'success' => true, 'message' => $body['message'] ?? __( 'License activated.', 'brand-font-manager' ) ];
     }
 
-    return [ 'success' => false, 'message' => $body['message'] ?? 'Activation échouée.' ];
+    return [ 'success' => false, 'message' => $body['message'] ?? __( 'Activation failed.', 'brand-font-manager' ) ];
 }
 
 /**
@@ -190,7 +191,8 @@ function bfm_admin_notice_no_license() {
 
     echo '<div class="notice notice-warning"><p>';
     echo '<strong>Brand Font Manager</strong> — ';
-    echo 'Veuillez <a href="' . esc_url( admin_url( 'admin.php?page=bfm-settings' ) ) . '">activer votre licence</a> pour utiliser le plugin.';
+    /* translators: %s: link to settings page */
+    echo wp_kses( sprintf( __( 'Please <a href="%s">activate your license</a> to use the plugin.', 'brand-font-manager' ), esc_url( admin_url( 'admin.php?page=bfm-settings' ) ) ), [ 'a' => [ 'href' => [] ] ] );
     echo '</p></div>';
 }
 add_action( 'admin_notices', 'bfm_admin_notice_no_license' );
@@ -205,9 +207,15 @@ function bfm_admin_notice_expiring() {
     if ( $screen && $screen->id === 'toplevel_page_bfm-settings' ) return;
 
     if ( $days <= 0 ) {
-        echo '<div class="notice notice-error"><p><strong>Brand Font Manager</strong> — Votre licence a expir&eacute;. <a href="' . esc_url( admin_url( 'admin.php?page=bfm-settings' ) ) . '">Renouveler</a></p></div>';
+        echo '<div class="notice notice-error"><p><strong>Brand Font Manager</strong> — ';
+        /* translators: %s: link to settings page */
+        echo wp_kses( sprintf( __( 'Your license has expired. <a href="%s">Renew</a>', 'brand-font-manager' ), esc_url( admin_url( 'admin.php?page=bfm-settings' ) ) ), [ 'a' => [ 'href' => [] ] ] );
+        echo '</p></div>';
     } else {
-        echo '<div class="notice notice-warning"><p><strong>Brand Font Manager</strong> — Votre licence expire dans ' . $days . ' jour' . ($days > 1 ? 's' : '') . '. <a href="' . esc_url( admin_url( 'admin.php?page=bfm-settings' ) ) . '">Voir</a></p></div>';
+        echo '<div class="notice notice-warning"><p><strong>Brand Font Manager</strong> — ';
+        /* translators: 1: number of days, 2: link to settings page */
+        echo wp_kses( sprintf( _n( 'Your license expires in %1$d day. <a href="%2$s">View</a>', 'Your license expires in %1$d days. <a href="%2$s">View</a>', $days, 'brand-font-manager' ), $days, esc_url( admin_url( 'admin.php?page=bfm-settings' ) ) ), [ 'a' => [ 'href' => [] ] ] );
+        echo '</p></div>';
     }
 }
 add_action( 'admin_notices', 'bfm_admin_notice_expiring' );
@@ -217,7 +225,7 @@ add_action( 'admin_notices', 'bfm_admin_notice_expiring' );
  */
 function bfm_ajax_activate_license() {
     check_ajax_referer( 'bfm_license_nonce', 'nonce' );
-    if ( ! current_user_can( defined('BFM_CAPABILITY') ? BFM_CAPABILITY : 'manage_options' ) ) wp_send_json_error( 'Permission refusée.' );
+    if ( ! current_user_can( defined('BFM_CAPABILITY') ? BFM_CAPABILITY : 'manage_options' ) ) wp_send_json_error( __( 'Permission denied.', 'brand-font-manager' ) );
 
     $key = isset( $_POST['license_key'] ) ? sanitize_text_field( wp_unslash( $_POST['license_key'] ) ) : '';
     $result = bfm_activate_license( $key );
@@ -232,10 +240,10 @@ add_action( 'wp_ajax_bfm_activate_license', 'bfm_ajax_activate_license' );
 
 function bfm_ajax_deactivate_license() {
     check_ajax_referer( 'bfm_license_nonce', 'nonce' );
-    if ( ! current_user_can( defined('BFM_CAPABILITY') ? BFM_CAPABILITY : 'manage_options' ) ) wp_send_json_error( 'Permission refusée.' );
+    if ( ! current_user_can( defined('BFM_CAPABILITY') ? BFM_CAPABILITY : 'manage_options' ) ) wp_send_json_error( __( 'Permission denied.', 'brand-font-manager' ) );
 
     bfm_deactivate_license();
-    wp_send_json_success( 'Licence désactivée.' );
+    wp_send_json_success( __( 'License deactivated.', 'brand-font-manager' ) );
 }
 add_action( 'wp_ajax_bfm_deactivate_license', 'bfm_ajax_deactivate_license' );
 

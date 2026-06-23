@@ -30,6 +30,28 @@
     background: #e5a840 !important;
 }
 
+/* ── Pairing Cards ───────────────────────────────────────────────────────── */
+
+.bfm-pairing-card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 150ms ease;
+}
+
+.bfm-pairing-card:hover {
+    border-color: #ffc45e;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ── Performance Score ───────────────────────────────────────────────────── */
+
+#bfm-score-circle {
+    transition: background 300ms ease;
+}
+
 /* ── Font Selects ─────────────────────────────────────────────────────────── */
 
 .bfm-font-select {
